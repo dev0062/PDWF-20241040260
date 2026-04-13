@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Biodata | Dev Alldino</title>
+    <link rel="stylesheet" type="text/css" href="form.css">
+</head>
+<body>
+    <div class="form-wrapper">
+        <form>
+            <fieldset>
+                <legend>Formulir Biodata Diri</legend>
+
+                <div class="form-row">
+                    <label>Nama Lengkap</label>
+                    <input type="text" name="nama" value="Dev Alldino Zain" readonly>
+                </div>
+                
+                <div class="form-row">
+                    <label>Nomor Induk Mahasiswa</label>
+                    <input type="text" name="nim" value="20240140260" readonly>
+                </div>
+
+                <div class="form-row">
+                    <label>Jenis Kelamin</label>
+                    <div class="options">
+                        <label><input type="radio" name="jk" value="laki-laki" checked> Laki-Laki</label>
+                        <label><input type="radio" name="jk" value="perempuan"> Perempuan</label>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <label>Kompetensi Utama</label>
+                    <div class="options vertical">
+                        <label><input type="checkbox" name="skill1" checked> Database Administration</label>
+                        <label><input type="checkbox" name="skill2" checked> Backend Development</label>
+                        <label><input type="checkbox" name="skill3"> UI/UX Design</label>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <label>Institusi Pendidikan</label>
+                    <select>
+                        <option>Universitas Muhammadiyah Yogyakarta</option>
+                        <option>Universitas Lainnya...</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <label>Deskripsi Singkat</label>
+                    <textarea rows='4' placeholder="Tuliskan bio singkat...">Mengelola data mahasiswa, melakukan grading, dan menyiapkan materi lab untuk mata kuliah Administrasi Basis Data.</textarea>
+                </div>
+
+                <div class="action-btn">
+                    <input type="submit" value="Simpan Biodata">
+                </div>
+            </fieldset>
+        </form>
+
+        <a href="index.html" class="back-link">← Kembali ke Beranda</a>
+    </div>
+</body>
+</html>

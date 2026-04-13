@@ -1,0 +1,89 @@
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: 'Inter', sans-serif;
+    background-color: #F0EFE9; /* Warm earth tone */
+    color: #2c3e50;
+}
+.form-wrapper {
+    max-width: 700px;
+    margin: 0 auto;
+}
+fieldset {
+    background: #ffffff;
+    border: none;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+legend {
+    background: #4A3B32; /* Espresso tone */
+    color: #ffffff;
+    padding: 10px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 18px;
+    margin-left: -20px;
+}
+.form-row {
+    margin-bottom: 25px;
+}
+.form-row label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #415A77;
+    font-size: 14px;
+}
+input[type="text"], select, textarea {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #E0E1DD;
+    border-radius: 8px;
+    background-color: #fafbfc;
+    box-sizing: border-box;
+    font-family: inherit;
+    transition: all 0.3s;
+}
+input[type="text"]:focus, select:focus, textarea:focus {
+    border-color: #1B263B;
+    outline: none;
+    background-color: #fff;
+}
+.options label {
+    display: inline-block;
+    margin-right: 20px;
+    font-weight: normal;
+    color: #1c2833;
+    cursor: pointer;
+}
+.options.vertical label {
+    display: block;
+    margin-bottom: 10px;
+}
+.action-btn input[type="submit"] {
+    background: #1B263B;
+    color: #fff;
+    border: none;
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.3s;
+}
+.action-btn input[type="submit"]:hover {
+    background: #0D1B2A;
+}
+.back-link {
+    display: inline-block;
+    margin-top: 25px;
+    color: #4A3B32;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+.back-link:hover {
+    color: #1B263B;
+}

@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    background-color: #e5e5e5;
+    background-image: radial-gradient(#d5d5d5 1px, transparent 1px);
+    background-size: 20px 20px;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #1c2833;
+}
+.hero-card {
+    background: #ffffff;
+    width: 90%;
+    max-width: 600px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    overflow: hidden;
+    position: relative;
+    z-index: 10;
+}
+.header-box {
+    background: linear-gradient(135deg, #1B263B 0%, #0D1B2A 100%);
+    color: #E0E1DD;
+    padding: 40px 20px;
+    text-align: center;
+}
+.header-box h1 {
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.header-box p {
+    margin: 10px 0 0 0;
+    font-size: 14px;
+    opacity: 0.8;
+}
+.content-box {
+    padding: 40px 30px;
+    text-align: center;
+}
+.content-box h2 {
+    color: #415A77;
+    margin-top: 0;
+}
+.btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+.btn-nav {
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.btn-nav.primary {
+    background-color: #1B263B;
+    color: #ffffff;
+    box-shadow: 0 4px 15px rgba(27, 38, 59, 0.3);
+}
+.btn-nav.primary:hover {
+    background-color: #415A77;
+    transform: translateY(-3px);
+}
+.btn-nav.secondary {
+    background-color: #E0E1DD;
+    color: #1B263B;
+}
+.btn-nav.secondary:hover {
+    background-color: #d1d2ce;
+    transform: translateY(-3px);
+}

@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: 'Inter', sans-serif;
+    background-color: #1B263B; /* Solid navy background */
+    color: #E0E1DD;
+}
+.content-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.section-card {
+    background: #ffffff;
+    color: #1c2833;
+    padding: 40px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    position: relative;
+}
+.badge {
+    position: absolute;
+    top: -15px;
+    left: 40px;
+    background: #4A3B32;
+    color: #fff;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 14px;
+    box-shadow: 0 4px 10px rgba(74, 59, 50, 0.4);
+}
+.badge.hobby {
+    background: #415A77;
+    box-shadow: 0 4px 10px rgba(65, 90, 119, 0.4);
+}
+.section-card h2 {
+    margin-top: 10px;
+    color: #0D1B2A;
+    font-size: 28px;
+}
+.section-card p {
+    line-height: 1.8;
+    color: #4b5563;
+    text-align: justify;
+}
+.achievement {
+    margin-top: 20px;
+    background: #F0EFE9;
+    padding: 20px;
+    border-left: 5px solid #415A77;
+    border-radius: 0 8px 8px 0;
+    color: #2c3e50;
+    line-height: 1.6;
+}
+.back-btn {
+    display: block;
+    text-align: center;
+    background: transparent;
+    color: #E0E1DD;
+    border: 2px solid #E0E1DD;
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s;
+    width: fit-content;
+    margin: 0 auto;
+}
+.back-btn:hover {
+    background: #E0E1DD;
+    color: #1B263B;
+}
